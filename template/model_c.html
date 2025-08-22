@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quiz Master</title>
+  <link rel="stylesheet" href="../static/css/model_c.css" />
+  <link rel="stylesheet" href="../static/css/mode_c_question_list.css" />
+  <link rel="icon" href="../static/img/quiz.png">
+</head>
+
+<body>
+
+
+  <label for="theme" class="theme">
+    <span class="theme__toggle-wrap">
+      <input id="theme" class="theme__toggle" type="checkbox" role="switch" name="theme" value="dark">
+      <span class="theme__fill"></span>
+      <span class="theme__icon">
+        <span class="theme__icon-part"></span>
+        <span class="theme__icon-part"></span>
+        <span class="theme__icon-part"></span>
+        <span class="theme__icon-part"></span>
+        <span class="theme__icon-part"></span>
+        <span class="theme__icon-part"></span>
+        <span class="theme__icon-part"></span>
+        <span class="theme__icon-part"></span>
+        <span class="theme__icon-part"></span>
+      </span>
+    </span>
+  </label>
+
+
+
+  <div class="container">
+    <h1>Quiz</h1>
+    <div class="score-timer">
+      <p id="score">Score: 0</p>
+      <p id="timer">Time Left: 30:00</p>
+    </div>
+    <div id="question-list"></div>
+    <div id="quiz-box">
+      <p id="question-number"></p>
+      <p id="question-text"></p>
+      <div id="options"></div>
+    </div>
+    <div class="navigation">
+      <button onclick="prevQuestion()">← Previous</button>
+      <button onclick="nextQuestion()">Next →</button>
+    </div>
+    <div id="result" style="display: none;"></div>
+  </div>
+  <script src="../js/model_c.js"></script>
+  <script src="../js/mode_c_question_list.js"></script>
+</body>
+
+</html>
